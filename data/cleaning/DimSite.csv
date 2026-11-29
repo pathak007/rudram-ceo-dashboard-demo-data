@@ -353,7 +353,9 @@ ST0351,C0047,"2-bed unit, Kewdale",SB25,2-bed unit
 ST0352,C0076,"3x2 house, Victoria Park",SB13,3x2 house
 ST0353,C0076,"3x2 house, Dianella",SB03,3x2 house
 ST0354,C0295,"2-bed unit, Victoria Park",SB13,2-bed unit
+ST0355,C0296,"3x2 house, East Perth",SB14,3x2 house
 ST0356,C0297,"3x2 house, Belmont",SB21,3x2 house
+ST0357,C0298,"Carpet steam clean, 3 rooms, Joondanna",SB04,Carpet steam clean
 ST0358,C0010,"Deep clean, 3x2 house, Subiaco",SB10,Deep clean
 ST0359,C0299,"Deep clean, 3x2 house, Maylands",SB24,Deep clean
 ST0360,C0237,"Carpet steam clean, 3 rooms, West Perth",SB09,Carpet steam clean
@@ -361,6 +363,7 @@ ST0361,C0073,"Deep clean, 3x2 house, Kewdale",SB25,Deep clean
 ST0362,C0300,"Deep clean, 3x2 house, Morley",SB01,Deep clean
 ST0363,C0237,"Carpet steam clean, 3 rooms, West Perth",SB09,Carpet steam clean
 ST0364,C0073,"Windows inside & out, 10 to 20, Kewdale",SB25,Windows inside & out
+ST0365,C0301,"After-party clean, Morley",SB01,After-party clean
 ST0366,C0302,"Pre-sale clean, Subiaco",SB10,Pre-sale clean
 ST0367,C0303,"One-off spring clean, Innaloo",SB08,One-off spring clean
 ST0368,C0304,"Pre-sale clean, Maylands",SB24,Pre-sale clean
