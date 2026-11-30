@@ -1305,7 +1305,7 @@ EX001303,Bill,2026-11-20,2026-11-20,Uniforms & sundries,461,Monthly,80.34,8.03,,
 EX001304,Bill,2026-11-22,2026-12-22,Perth Clean Supply Co,310,Weekly supplies,69.68,6.97,,
 EX001305,Bill,2026-11-22,2026-12-22,WA Hygiene Wholesale,311,Weekly supplies,42.1,4.21,,
 EX001306,Bill,2026-11-22,2026-12-22,SafeWorks Supplies,313,Weekly supplies,12.43,1.24,,
-EX001307,Bill,2026-11-22,2026-11-29,Fleet fuel card,314,Weekly supplies,156.42,15.64,,
+EX001307,Bill,2026-11-22,2026-11-29,Fleet fuel card,314,Weekly supplies,156.42,15.64,,2026-11-29
 EX001308,Payroll,2026-11-22,2026-11-22,Payroll - Tom,475,Field wages,101.56,0.0,S04,
 EX001309,Payroll,2026-11-22,2026-11-22,Payroll - Zara,475,Field wages,93.1,0.0,S07,
 EX001310,Payroll,2026-11-22,2026-11-22,Payroll - Tom,476,Super & on-costs,15.11,0.0,S04,
@@ -1320,3 +1320,17 @@ EX001318,Bill,2026-11-25,2026-11-25,Northbridge Bookkeeping,412,Monthly,385.64,3
 EX001319,Bill,2026-11-28,2026-11-28,Equipment Hire WA,312,Carpet extractor hire SPC-1141,58.92,5.89,,2026-11-28
 EX001320,Bill,2026-11-28,2026-11-28,Google Ads,400,Monthly,321.37,32.14,,2026-11-28
 EX001321,Bill,2026-11-28,2026-11-28,Bank & card terminal fees,404,Monthly,68.56,0.0,,2026-11-28
+EX001322,Bill,2026-11-29,2026-12-29,Perth Clean Supply Co,310,Weekly supplies,189.7,18.97,,
+EX001323,Bill,2026-11-29,2026-12-29,WA Hygiene Wholesale,311,Weekly supplies,62.02,6.2,,
+EX001324,Bill,2026-11-29,2026-12-29,SafeWorks Supplies,313,Weekly supplies,30.69,3.07,,
+EX001325,Bill,2026-11-29,2026-12-06,Fleet fuel card,314,Weekly supplies,260.67,26.07,,
+EX001326,Payroll,2026-11-29,2026-11-29,Payroll - Tom,475,Field wages,626.28,0.0,S04,
+EX001327,Payroll,2026-11-29,2026-11-29,Payroll - Zara,475,Field wages,990.2,0.0,S07,
+EX001328,Payroll,2026-11-29,2026-11-29,Payroll - Tom,476,Super & on-costs,93.19,0.0,S04,
+EX001329,Payroll,2026-11-29,2026-11-29,Payroll - Zara,476,Super & on-costs,147.34,0.0,S07,
+EX001330,Payroll,2026-11-29,2026-11-29,Payroll - Jess,477,Field wages,797.03,0.0,S03,
+EX001331,Payroll,2026-11-29,2026-11-29,Payroll - Priya,477,Field wages,641.89,0.0,S02,
+EX001332,Payroll,2026-11-29,2026-11-29,Payroll - Sam,477,Field wages,874.59,0.0,S01,
+EX001333,Payroll,2026-11-29,2026-11-29,Payroll - Jess,478,Super & on-costs,118.3,0.0,S03,
+EX001334,Payroll,2026-11-29,2026-11-29,Payroll - Priya,478,Super & on-costs,95.27,0.0,S02,
+EX001335,Payroll,2026-11-29,2026-11-29,Payroll - Sam,478,Super & on-costs,129.81,0.0,S01,

@@ -687,7 +687,7 @@ ENQ-2684,2026-11-11,Google search,RES,SPC,205.0,Lost,2026-11-13,No response afte
 ENQ-2685,2026-11-13,Property manager,EOL,EOL,480.0,Won,2026-11-15,,C0294
 ENQ-2686,2026-11-14,Google search,RES,SPC,195.0,Lost,2026-11-21,Price too high,
 ENQ-2687,2026-11-17,Property manager,EOL,EOL,435.0,Won,2026-11-17,,C0296
-ENQ-2688,2026-11-17,NDIS coordinator,RES,SPC,390.0,Open,,,
+ENQ-2688,2026-11-17,NDIS coordinator,RES,SPC,390.0,Lost,2026-11-29,Changed plans,
 ENQ-2689,2026-11-18,Google search,RES,SPC,375.0,Lost,2026-11-27,No response after quote,
 ENQ-2690,2026-11-18,Facebook,RES,SPC,370.0,Lost,2026-11-26,Timing did not suit,
 ENQ-2691,2026-11-19,Google search,EOL,EOL,450.0,Won,2026-11-22,,C0076
@@ -695,10 +695,10 @@ ENQ-2692,2026-11-19,Property manager,EOL,EOL,430.0,Won,2026-11-21,,C0297
 ENQ-2693,2026-11-19,Property manager,EOL,EOL,480.0,Open,,,
 ENQ-2694,2026-11-19,Facebook,RES,SPC,350.0,Lost,2026-11-26,Changed plans,
 ENQ-2695,2026-11-19,Google search,EOL,EOL,345.0,Lost,2026-11-24,Went with another cleaner,
-ENQ-2696,2026-11-19,Google search,EOL,EOL,315.0,Open,,,
+ENQ-2696,2026-11-19,Google search,EOL,EOL,315.0,Lost,2026-11-29,Went with another cleaner,
 ENQ-2697,2026-11-20,Referral,RES,SPC,185.0,Won,2026-11-20,,C0298
 ENQ-2698,2026-11-20,Referral,RES,ADH,215.0,Won,2026-11-22,,C0318
-ENQ-2699,2026-11-20,Website form,RES,SPC,395.0,Open,,,
+ENQ-2699,2026-11-20,Website form,RES,SPC,395.0,Lost,2026-11-29,No response after quote,
 ENQ-2700,2026-11-21,Google search,RES,SPC,350.0,Won,2026-11-23,,C0010
 ENQ-2701,2026-11-22,NDIS coordinator,RES,ADH,315.0,Won,2026-11-23,,C0302
 ENQ-2702,2026-11-22,Property manager,EOL,EOL,330.0,Open,,,
@@ -712,3 +712,4 @@ ENQ-2709,2026-11-27,Property manager,EOL,EOL,295.0,Won,2026-11-27,,C0076
 ENQ-2710,2026-11-27,Referral,EOL,EOL,405.0,Open,,,
 ENQ-2711,2026-11-27,Google search,RES,SPC,200.0,Open,,,
 ENQ-2712,2026-11-28,Google search,EOL,EOL,530.0,Open,,,
+ENQ-2713,2026-11-29,Website form,EOL,EOL,635.0,Open,,,
