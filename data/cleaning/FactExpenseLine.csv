@@ -1250,7 +1250,7 @@ EX001248,Payroll,2026-10-25,2026-10-25,Payroll - Priya,478,Super & on-costs,76.2
 EX001249,Payroll,2026-10-25,2026-10-25,Payroll - Sam,478,Super & on-costs,75.72,0.0,S01,
 EX001250,Bill,2026-10-28,2026-10-28,Google Ads,400,Monthly,321.37,32.14,,2026-10-28
 EX001251,Bill,2026-10-28,2026-10-28,Bank & card terminal fees,404,Monthly,68.56,0.0,,2026-10-28
-EX001252,Bill,2026-10-31,2026-11-30,Perth Clean Supply Co,310,Weekly supplies,88.09,8.81,,
+EX001252,Bill,2026-10-31,2026-11-30,Perth Clean Supply Co,310,Weekly supplies,88.09,8.81,,2026-12-01
 EX001253,Bill,2026-10-31,2026-11-30,WA Hygiene Wholesale,311,Weekly supplies,41.85,4.19,,2026-11-30
 EX001254,Bill,2026-10-31,2026-11-30,SafeWorks Supplies,313,Weekly supplies,16.19,1.62,,2026-11-27
 EX001255,Bill,2026-10-31,2026-11-07,Fleet fuel card,314,Weekly supplies,188.1,18.81,,2026-11-07
@@ -1342,3 +1342,4 @@ EX001340,Payroll,2026-11-30,2026-11-30,Payroll - Priya,477,Field wages,83.07,0.0
 EX001341,Payroll,2026-11-30,2026-11-30,Payroll - Priya,478,Super & on-costs,12.33,0.0,S02,
 EX001342,Payroll,2026-11-30,2026-11-30,Payroll - Sam (admin),480,Director admin & quoting,1221.2,0.0,S01,
 EX001343,Payroll,2026-11-30,2026-11-30,Payroll - Sam (admin),481,Director super,140.44,0.0,S01,
+EX001344,Bill,2026-12-02,2026-12-02,Equipment Hire WA,312,Carpet extractor hire SPC-1142,58.92,5.89,,2026-12-02
