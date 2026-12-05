@@ -715,9 +715,10 @@ ENQ-2712,2026-11-28,Google search,EOL,EOL,530.0,Open,,,
 ENQ-2713,2026-11-29,Website form,EOL,EOL,635.0,Won,2026-11-30,,C0040
 ENQ-2714,2026-11-30,Referral,EOL,EOL,455.0,Won,2026-12-02,,C0309
 ENQ-2715,2026-11-30,Referral,EOL,EOL,515.0,Open,,,
-ENQ-2716,2026-11-30,Property manager,RES,ADH,310.0,Open,,,
+ENQ-2716,2026-11-30,Property manager,RES,ADH,310.0,Lost,2026-12-04,Price too high,
 ENQ-2717,2026-12-01,Facebook,RES,SPC,170.0,Open,,,
-ENQ-2718,2026-12-01,Website form,RES,SPC,260.0,Open,,,
-ENQ-2719,2026-12-02,Property manager,EOL,EOL,445.0,Open,,,
+ENQ-2718,2026-12-01,Website form,RES,SPC,260.0,Lost,2026-12-04,No response after quote,
+ENQ-2719,2026-12-02,Property manager,EOL,EOL,445.0,Won,2026-12-04,,C0047
 ENQ-2720,2026-12-02,Referral,EOL,EOL,530.0,Open,,,
 ENQ-2721,2026-12-03,Google search,RES,ADH,240.0,Open,,,
+ENQ-2722,2026-12-04,Referral,RES,SPC,230.0,Open,,,
