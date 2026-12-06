@@ -720,5 +720,8 @@ ENQ-2717,2026-12-01,Facebook,RES,SPC,170.0,Open,,,
 ENQ-2718,2026-12-01,Website form,RES,SPC,260.0,Lost,2026-12-04,No response after quote,
 ENQ-2719,2026-12-02,Property manager,EOL,EOL,445.0,Won,2026-12-04,,C0047
 ENQ-2720,2026-12-02,Referral,EOL,EOL,530.0,Open,,,
-ENQ-2721,2026-12-03,Google search,RES,ADH,240.0,Open,,,
+ENQ-2721,2026-12-03,Google search,RES,ADH,240.0,Won,2026-12-05,,C0317
 ENQ-2722,2026-12-04,Referral,RES,SPC,230.0,Open,,,
+ENQ-2723,2026-12-05,Property manager,EOL,EOL,445.0,Won,2026-12-05,,C0308
+ENQ-2724,2026-12-05,Google search,RES,SPC,185.0,Open,,,
+ENQ-2725,2026-12-05,Google search,EOL,EOL,435.0,Open,,,
