@@ -705,7 +705,7 @@ ENQ-2702,2026-11-22,Property manager,EOL,EOL,330.0,Lost,2026-12-01,No response a
 ENQ-2703,2026-11-24,Google search,RES,SPC,240.0,Won,2026-11-25,,C0310
 ENQ-2704,2026-11-24,Website form,RES,ADH,225.0,Won,2026-11-27,,C0315
 ENQ-2705,2026-11-25,Website form,RES,ADH,190.0,Won,2026-11-27,,C0301
-ENQ-2706,2026-11-25,Google search,RES,ADH,305.0,Open,,,
+ENQ-2706,2026-11-25,Google search,RES,ADH,305.0,Lost,2026-12-06,Timing did not suit,
 ENQ-2707,2026-11-26,NDIS coordinator,RES,SPC,340.0,Lost,2026-12-02,No response after quote,
 ENQ-2708,2026-11-26,Google search,RES,REG,195.0,Lost,2026-12-02,Changed plans,
 ENQ-2709,2026-11-27,Property manager,EOL,EOL,295.0,Won,2026-11-27,,C0076
@@ -725,3 +725,6 @@ ENQ-2722,2026-12-04,Referral,RES,SPC,230.0,Open,,,
 ENQ-2723,2026-12-05,Property manager,EOL,EOL,445.0,Won,2026-12-05,,C0308
 ENQ-2724,2026-12-05,Google search,RES,SPC,185.0,Open,,,
 ENQ-2725,2026-12-05,Google search,EOL,EOL,435.0,Open,,,
+ENQ-2726,2026-12-06,Facebook,EOL,EOL,385.0,Open,,,
+ENQ-2727,2026-12-06,Website form,RES,ADH,235.0,Open,,,
+ENQ-2728,2026-12-06,Property manager,EOL,EOL,450.0,Open,,,
