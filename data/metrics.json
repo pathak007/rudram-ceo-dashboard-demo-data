@@ -1,9 +1,9 @@
 {
-  "as_at": "2026-12-07",
+  "as_at": "2026-12-08",
   "window_start": "2026-08-01",
   "window_end": "2026-11-30",
   "period_label": "Aug\u2013Nov 2026 \u00b7 example business \u00b7 updated daily",
-  "generated": "2026-12-08 14:52",
+  "generated": "2026-12-09 12:59",
   "big_picture": {
     "revenue": 75895.03,
     "net_profit": 4129.56,
@@ -204,32 +204,32 @@
     }
   },
   "cash": {
-    "cash_in_bank": 21945.05,
-    "owed_to_you": 14032.19,
+    "cash_in_bank": 22958.71,
+    "owed_to_you": 14232.58,
     "overdue_invoices": 12,
-    "tax_set_aside": 5086.842,
+    "tax_set_aside": 5197.212,
     "next_30_days": 16472.4462,
-    "safe_owner_pay": 385.7618,
+    "safe_owner_pay": 1289.0518,
     "aged": {
-      "0-30 days": 9264.43,
+      "0-30 days": 9464.82,
       "31-60 days": 2299.44,
       "61-90 days": 685.8,
       "90+ days": 1782.52
     },
     "forecast": [
-      22863.4454,
-      23781.8408,
-      24700.2362,
-      25618.6315,
-      26537.0269,
-      27455.4223,
-      28373.8177,
-      25063.7263,
-      25982.1217,
-      26900.5171,
-      27818.9125,
-      23650.4659,
-      24568.8612
+      23945.9408,
+      24933.1715,
+      25920.4023,
+      26907.6331,
+      27894.8638,
+      28882.0946,
+      29869.3254,
+      26628.0694,
+      27615.3002,
+      28602.5309,
+      29589.7617,
+      25379.7805,
+      26367.0112
     ],
     "minimum_cash": 10000.0,
     "avg_monthly_sales": 18973.7575,
@@ -242,7 +242,7 @@
       "status": "Not yet",
       "fails": 2,
       "metrics": {
-        "CashBufferWeeks": 5.7095,
+        "CashBufferWeeks": 5.9733,
         "LabourPctRevenue": 0.648,
         "TimeOnCleansMin3M": 0.7997
       }
@@ -254,7 +254,7 @@
       "metrics": {
         "PaybackMonths": 34.5455,
         "RepaymentsPctRevenue": 0.0332,
-        "CashLeftAfterDeposit": -7214.2382
+        "CashLeftAfterDeposit": -6310.9482
       }
     },
     {
@@ -264,17 +264,17 @@
       "metrics": {
         "PaybackMonths": 10.8333,
         "RepaymentsPctRevenue": 0.0126,
-        "CashLeftAfterDeposit": -914.2382
+        "CashLeftAfterDeposit": -10.9482
       }
     },
     {
       "card": "Can we buy the scrubber ($12,500)?",
-      "status": "Not yet",
-      "fails": 2,
+      "status": "Watch",
+      "fails": 1,
       "metrics": {
         "PaybackMonths": 19.2308,
         "RepaymentsPctRevenue": 0.019,
-        "CashLeftAfterDeposit": -864.2382
+        "CashLeftAfterDeposit": 39.0518
       }
     },
     {
@@ -293,7 +293,7 @@
       "fails": 1,
       "metrics": {
         "ScenarioSalesVsBreakEven": -508.4673,
-        "ScenarioCashWeeks": 78.632,
+        "ScenarioCashWeeks": 88.9886,
         "LargestClientShare": 0.0446
       }
     },
@@ -303,7 +303,7 @@
       "fails": 1,
       "metrics": {
         "ScenarioSalesVsBreakEven": -2405.8431,
-        "ScenarioCashWeeks": 16.6186,
+        "ScenarioCashWeeks": 18.8075,
         "LargestClientShare": 0.0446
       }
     },
@@ -313,7 +313,7 @@
       "fails": 2,
       "metrics": {
         "ScenarioSalesVsBreakEven": -4303.2188,
-        "ScenarioCashWeeks": 9.2911,
+        "ScenarioCashWeeks": 10.5149,
         "LargestClientShare": 0.0446
       }
     }
