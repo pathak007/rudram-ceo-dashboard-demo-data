@@ -709,27 +709,28 @@ ENQ-2706,2026-11-25,Google search,RES,ADH,305.0,Lost,2026-12-06,Timing did not s
 ENQ-2707,2026-11-26,NDIS coordinator,RES,SPC,340.0,Lost,2026-12-02,No response after quote,
 ENQ-2708,2026-11-26,Google search,RES,REG,195.0,Lost,2026-12-02,Changed plans,
 ENQ-2709,2026-11-27,Property manager,EOL,EOL,295.0,Won,2026-11-27,,C0076
-ENQ-2710,2026-11-27,Referral,EOL,EOL,405.0,Open,,,
+ENQ-2710,2026-11-27,Referral,EOL,EOL,405.0,Lost,2026-12-09,Changed plans,
 ENQ-2711,2026-11-27,Google search,RES,SPC,200.0,Lost,2026-11-30,Changed plans,
 ENQ-2712,2026-11-28,Google search,EOL,EOL,530.0,Open,,,
 ENQ-2713,2026-11-29,Website form,EOL,EOL,635.0,Won,2026-11-30,,C0040
 ENQ-2714,2026-11-30,Referral,EOL,EOL,455.0,Won,2026-12-02,,C0309
-ENQ-2715,2026-11-30,Referral,EOL,EOL,515.0,Open,,,
+ENQ-2715,2026-11-30,Referral,EOL,EOL,515.0,Lost,2026-12-09,Changed plans,
 ENQ-2716,2026-11-30,Property manager,RES,ADH,310.0,Lost,2026-12-04,Price too high,
 ENQ-2717,2026-12-01,Facebook,RES,SPC,170.0,Open,,,
 ENQ-2718,2026-12-01,Website form,RES,SPC,260.0,Lost,2026-12-04,No response after quote,
 ENQ-2719,2026-12-02,Property manager,EOL,EOL,445.0,Won,2026-12-04,,C0047
-ENQ-2720,2026-12-02,Referral,EOL,EOL,530.0,Open,,,
+ENQ-2720,2026-12-02,Referral,EOL,EOL,530.0,Lost,2026-12-09,Timing did not suit,
 ENQ-2721,2026-12-03,Google search,RES,ADH,240.0,Won,2026-12-05,,C0317
 ENQ-2722,2026-12-04,Referral,RES,SPC,230.0,Lost,2026-12-07,No response after quote,
 ENQ-2723,2026-12-05,Property manager,EOL,EOL,445.0,Won,2026-12-05,,C0308
 ENQ-2724,2026-12-05,Google search,RES,SPC,185.0,Won,2026-12-08,,C0313
 ENQ-2725,2026-12-05,Google search,EOL,EOL,435.0,Open,,,
 ENQ-2726,2026-12-06,Facebook,EOL,EOL,385.0,Won,2026-12-07,,C0305
-ENQ-2727,2026-12-06,Website form,RES,ADH,235.0,Open,,,
+ENQ-2727,2026-12-06,Website form,RES,ADH,235.0,Won,2026-12-09,,C0316
 ENQ-2728,2026-12-06,Property manager,EOL,EOL,450.0,Won,2026-12-07,,C0306
 ENQ-2729,2026-12-07,Property manager,EOL,EOL,465.0,Won,2026-12-08,,C0307
 ENQ-2730,2026-12-07,Property manager,EOL,EOL,510.0,Open,,,
 ENQ-2731,2026-12-07,Property manager,RES,ADH,270.0,Open,,,
 ENQ-2732,2026-12-08,NDIS coordinator,EOL,EOL,580.0,Open,,,
-ENQ-2733,2026-12-08,NDIS coordinator,RES,ADH,240.0,Open,,,
+ENQ-2733,2026-12-08,NDIS coordinator,RES,ADH,240.0,Won,2026-12-09,,C0319
+ENQ-2734,2026-12-09,Property manager,RES,SPC,310.0,Open,,,
