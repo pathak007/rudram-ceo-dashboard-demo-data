@@ -711,7 +711,7 @@ ENQ-2708,2026-11-26,Google search,RES,REG,195.0,Lost,2026-12-02,Changed plans,
 ENQ-2709,2026-11-27,Property manager,EOL,EOL,295.0,Won,2026-11-27,,C0076
 ENQ-2710,2026-11-27,Referral,EOL,EOL,405.0,Lost,2026-12-09,Changed plans,
 ENQ-2711,2026-11-27,Google search,RES,SPC,200.0,Lost,2026-11-30,Changed plans,
-ENQ-2712,2026-11-28,Google search,EOL,EOL,530.0,Open,,,
+ENQ-2712,2026-11-28,Google search,EOL,EOL,530.0,Lost,2026-12-10,Went with another cleaner,
 ENQ-2713,2026-11-29,Website form,EOL,EOL,635.0,Won,2026-11-30,,C0040
 ENQ-2714,2026-11-30,Referral,EOL,EOL,455.0,Won,2026-12-02,,C0309
 ENQ-2715,2026-11-30,Referral,EOL,EOL,515.0,Lost,2026-12-09,Changed plans,
@@ -729,8 +729,9 @@ ENQ-2726,2026-12-06,Facebook,EOL,EOL,385.0,Won,2026-12-07,,C0305
 ENQ-2727,2026-12-06,Website form,RES,ADH,235.0,Won,2026-12-09,,C0316
 ENQ-2728,2026-12-06,Property manager,EOL,EOL,450.0,Won,2026-12-07,,C0306
 ENQ-2729,2026-12-07,Property manager,EOL,EOL,465.0,Won,2026-12-08,,C0307
-ENQ-2730,2026-12-07,Property manager,EOL,EOL,510.0,Open,,,
+ENQ-2730,2026-12-07,Property manager,EOL,EOL,510.0,Lost,2026-12-10,Price too high,
 ENQ-2731,2026-12-07,Property manager,RES,ADH,270.0,Open,,,
 ENQ-2732,2026-12-08,NDIS coordinator,EOL,EOL,580.0,Open,,,
 ENQ-2733,2026-12-08,NDIS coordinator,RES,ADH,240.0,Won,2026-12-09,,C0319
 ENQ-2734,2026-12-09,Property manager,RES,SPC,310.0,Open,,,
+ENQ-2735,2026-12-10,Facebook,EOL,EOL,435.0,Open,,,
