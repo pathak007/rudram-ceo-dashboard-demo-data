@@ -730,9 +730,9 @@ ENQ-2727,2026-12-06,Website form,RES,ADH,235.0,Won,2026-12-09,,C0316
 ENQ-2728,2026-12-06,Property manager,EOL,EOL,450.0,Won,2026-12-07,,C0306
 ENQ-2729,2026-12-07,Property manager,EOL,EOL,465.0,Won,2026-12-08,,C0307
 ENQ-2730,2026-12-07,Property manager,EOL,EOL,510.0,Lost,2026-12-10,Price too high,
-ENQ-2731,2026-12-07,Property manager,RES,ADH,270.0,Open,,,
+ENQ-2731,2026-12-07,Property manager,RES,ADH,270.0,Lost,2026-12-13,Went with another cleaner,
 ENQ-2732,2026-12-08,NDIS coordinator,EOL,EOL,580.0,Won,2026-12-11,,C0047
 ENQ-2733,2026-12-08,NDIS coordinator,RES,ADH,240.0,Won,2026-12-09,,C0319
-ENQ-2734,2026-12-09,Property manager,RES,SPC,310.0,Open,,,
-ENQ-2735,2026-12-10,Facebook,EOL,EOL,435.0,Open,,,
+ENQ-2734,2026-12-09,Property manager,RES,SPC,310.0,Lost,2026-12-13,Price too high,
+ENQ-2735,2026-12-10,Facebook,EOL,EOL,435.0,Lost,2026-12-13,Went with another cleaner,
 ENQ-2736,2026-12-12,Property manager,RES,SPC,225.0,Open,,,

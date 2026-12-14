@@ -1,0 +1,41 @@
+{
+  "week_starting": "2026-12-14",
+  "generated": "2026-12-14 17:06",
+  "model": "claude-sonnet-5-5",
+  "as_at": "2026-12-13",
+  "facts": [
+    "Report period: August to November (the last 4 complete months).",
+    "Total revenue for the period: $75.9K. Net profit: $4.1K. Profit margin: 5.4%.",
+    "Revenue by month: August $17.9K, September $20.5K, October $18.2K, November $19.2K.",
+    "Net profit by month: August $1.2K, September $0.2K, October $0.8K, November $2.0K.",
+    "Best month for sales: September at $20.5K, up 14% on August.",
+    "Average clean value: $179 across 423 cleans. Quotes won: 43%.",
+    "Biggest service type: Regular / Recurring Clean, $32.1K revenue, margin after overheads -2%, labour takes 72c of every dollar.",
+    "Strongest service type: Carpet / Window / Deep Clean, margin after overheads 23% (keeps 23c of every dollar).",
+    "Cleans cost 11% more than quoted: $5.8K over quote in total, 289 of 423 cleans over budget.",
+    "Revenue per paid hour: $56 against a target of $57. 80% of paid time is spent cleaning. Labour is 65% of revenue.",
+    "Average monthly sales: $19.0K. Break-even: $17.6K a month. A 7% drop in sales would mean a loss."
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "raw": "{\"points\": [{\"headline\": \"Sales held up over four months\", \"body\": \", averaging $19.0K a month, which sits just above the $17.6K needed to break even.\"}, {\"headline\": \"Regular cleans lose money\", \"body\": \", with a margin of -2% even though they bring in the most sales at $32.1K. See Where the Money's Made.\"}, {\"headline\": \"Cleans keep running over quote\", \"body\": \", costing 11% more than quoted and adding up to $5.8K over the period. See Job Check.\"}]}",
+      "problems": []
+    }
+  ],
+  "published": true,
+  "points": [
+    {
+      "headline": "Sales held up over four months",
+      "body": ", averaging $19.0K a month, which sits just above the $17.6K needed to break even."
+    },
+    {
+      "headline": "Regular cleans lose money",
+      "body": ", with a margin of -2% even though they bring in the most sales at $32.1K. See Where the Money's Made."
+    },
+    {
+      "headline": "Cleans keep running over quote",
+      "body": ", costing 11% more than quoted and adding up to $5.8K over the period. See Job Check."
+    }
+  ]
+}
