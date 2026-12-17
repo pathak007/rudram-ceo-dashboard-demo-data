@@ -1,4 +1,4 @@
-Demo Cleaning Co Pty Ltd  |  Aug–Nov 2026 · example business · updated daily  |  window 2026-08-01 to 2026-11-30  |  as at 2026-12-15  |  generated 2026-12-16 17:18
+Demo Cleaning Co Pty Ltd  |  Aug–Nov 2026 · example business · updated daily  |  window 2026-08-01 to 2026-11-30  |  as at 2026-12-16  |  generated 2026-12-17 09:33
 
 ==============================================================================
 1. THE BIG PICTURE  ·  How's the business going?
@@ -80,34 +80,34 @@ Demo Cleaning Co Pty Ltd  |  Aug–Nov 2026 · example business · updated daily
 ==============================================================================
 5. CASH & MY PAY  ·  What's in the bank, what's owed, what can I take?
 ==============================================================================
-  Cash in bank $26.9K | Owed to you $12.3K | Overdue invoices 17 | Tax & BAS set aside $5.9K | Safe owner's pay $4.5K
-  Who owes you, and for how long:  0-30 days $8,635  31-60 days $1,892  61-90 days $907  90+ days $884
-  Tax set-aside: GST collected $4,391 - GST paid $821 + PAYGW $2,345 (since 2026-10-01)
-  Cash next 13 weeks (min $10,000; BAS $5,915 in the forecast): 28.1 29.3 30.5 31.7 32.9 34.1 30.9 32.1 33.3 34.5 29.8 31.0 32.2
+  Cash in bank $24.9K | Owed to you $12.0K | Overdue invoices 19 | Tax & BAS set aside $6.0K | Safe owner's pay $2.1K
+  Who owes you, and for how long:  0-30 days $8,295  31-60 days $1,892  61-90 days $907  90+ days $884
+  Tax set-aside: GST collected $4,469 - GST paid $821 + PAYGW $2,345 (since 2026-10-01)
+  Cash next 13 weeks (min $10,000; BAS $5,993 in the forecast): 26.1 27.2 28.3 29.4 30.5 31.6 28.4 29.5 30.6 31.7 26.8 27.9 29.1
   Sales vs break-even: average sales $19.0K/month, break-even $17.6K (fixed $13.1K/month, contribution margin 74%)
   Insight: You're only $1.4K a month above break-even. A 7% drop in sales and you're running at a loss.
-  Safe pay card: cash $26,916 - tax & BAS $5,915 - next 30 days' bills & wages $16,454 = $4,547
+  Safe pay card: cash $24,950 - tax & BAS $5,993 - next 30 days' bills & wages $16,867 = $2,090
 
 ==============================================================================
 6. CAN I AFFORD IT?  ·  What must be true before you hire, spend, discount or invest?
 ==============================================================================
-  Safe owner's pay $4,547  (cash $26,916, less tax & BAS $5,915, less next 30 days $16,454)
+  Safe owner's pay $2,090  (cash $24,950, less tax & BAS $5,993, less next 30 days $16,867)
   Can we hire another cleaner?  →  Not yet
-     ⊖ CashBufferWeeks            actual 7.011  >= 8.0
+     ⊖ CashBufferWeeks            actual 6.339  >= 8.0
      ⊖ LabourPctRevenue           actual 0.648  <= 0.55
      ✓ TimeOnCleansMin3M          actual 0.800  >= 0.75
   Can we buy the van ($38,000)?  →  Not yet
      ⊖ PaybackMonths              actual 34.545  <= 18.0
      ✓ RepaymentsPctRevenue       actual 0.033  <= 0.06
-     ⊖ CashLeftAfterDeposit       actual -3,053.412  >= 0.0
+     ⊖ CashLeftAfterDeposit       actual -5,510.107  >= 0.0
   Can we buy the extractor ($6,500)?  →  Ready
      ✓ PaybackMonths              actual 10.833  <= 18.0
      ✓ RepaymentsPctRevenue       actual 0.013  <= 0.06
-     ✓ CashLeftAfterDeposit       actual 3,246.588  >= 0.0
+     ✓ CashLeftAfterDeposit       actual 789.893  >= 0.0
   Can we buy the scrubber ($12,500)?  →  Watch
      ⊖ PaybackMonths              actual 19.231  <= 18.0
      ✓ RepaymentsPctRevenue       actual 0.019  <= 0.06
-     ✓ CashLeftAfterDeposit       actual 3,296.588  >= 0.0
+     ✓ CashLeftAfterDeposit       actual 839.893  >= 0.0
   Is our pricing working?  →  Not yet
      ⊖ WorstServiceMargin         actual -0.018  >= 0.15
      ⊖ OverQuotePct               actual 0.114  <= 0.1
@@ -115,15 +115,15 @@ Demo Cleaning Co Pty Ltd  |  Aug–Nov 2026 · example business · updated daily
      (worst = Regular / Recurring Clean, best = Carpet / Window / Deep Clean)
   What if sales drop 10%? (sales $17.1K/month vs break-even $17.6K)  →  Watch
      ⊖ ScenarioSalesVsBreakEven   actual -508.467  >= 0.0
-     ✓ ScenarioCashWeeks          actual 126.132  >= 13.0
+     ✓ ScenarioCashWeeks          actual 102.692  >= 13.0
      ✓ LargestClientShare         actual 0.045  <= 0.2
   What if sales drop 20%? (sales $15.2K/month vs break-even $17.6K)  →  Watch
      ⊖ ScenarioSalesVsBreakEven   actual -2,405.843  >= 0.0
-     ✓ ScenarioCashWeeks          actual 26.658  >= 13.0
+     ✓ ScenarioCashWeeks          actual 21.704  >= 13.0
      ✓ LargestClientShare         actual 0.045  <= 0.2
-  What if sales drop 30%? (sales $13.3K/month vs break-even $17.6K)  →  Watch
+  What if sales drop 30%? (sales $13.3K/month vs break-even $17.6K)  →  Not yet
      ⊖ ScenarioSalesVsBreakEven   actual -4,303.219  >= 0.0
-     ✓ ScenarioCashWeeks          actual 14.904  >= 13.0
+     ⊖ ScenarioCashWeeks          actual 12.134  >= 13.0
      ✓ LargestClientShare         actual 0.045  <= 0.2
      (largest client: Cityside Dental 4.5% of sales)
 
