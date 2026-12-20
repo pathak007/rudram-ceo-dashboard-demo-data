@@ -1,9 +1,9 @@
 {
-  "as_at": "2026-12-19",
+  "as_at": "2026-12-20",
   "window_start": "2026-08-01",
   "window_end": "2026-11-30",
   "period_label": "Aug\u2013Nov 2026 \u00b7 example business \u00b7 updated daily",
-  "generated": "2026-12-20 07:22",
+  "generated": "2026-12-21 07:47",
   "big_picture": {
     "revenue": 75895.03,
     "net_profit": 4129.56,
@@ -204,32 +204,32 @@
     }
   },
   "cash": {
-    "cash_in_bank": 27093.12,
-    "owed_to_you": 10854.85,
-    "overdue_invoices": 17,
-    "tax_set_aside": 6087.4664,
-    "next_30_days": 16735.2495,
-    "safe_owner_pay": 4270.4041,
+    "cash_in_bank": 27820.95,
+    "owed_to_you": 9786.35,
+    "overdue_invoices": 16,
+    "tax_set_aside": 6264.446,
+    "next_30_days": 16763.3538,
+    "safe_owner_pay": 4793.1502,
     "aged": {
-      "0-30 days": 7172.02,
+      "0-30 days": 6103.52,
       "31-60 days": 1892.44,
       "61-90 days": 906.62,
       "90+ days": 883.77
     },
     "forecast": [
-      28339.9962,
-      29586.8723,
-      30833.7485,
-      32080.6246,
-      33327.5008,
-      30189.5477,
-      31436.4238,
-      32683.3,
-      33930.1761,
-      35177.0523,
-      30336.462,
-      31583.3382,
-      32830.2144
+      29120.2915,
+      30419.6331,
+      31718.9746,
+      33018.3162,
+      34317.6577,
+      31243.7562,
+      32543.0978,
+      33842.4393,
+      35141.7808,
+      30176.6764,
+      31476.0179,
+      32775.3595,
+      34074.701
     ],
     "minimum_cash": 10000.0,
     "avg_monthly_sales": 18973.7575,
@@ -242,7 +242,7 @@
       "status": "Not yet",
       "fails": 2,
       "metrics": {
-        "CashBufferWeeks": 6.9383,
+        "CashBufferWeeks": 7.1127,
         "LabourPctRevenue": 0.648,
         "TimeOnCleansMin3M": 0.7997
       }
@@ -254,7 +254,7 @@
       "metrics": {
         "PaybackMonths": 34.5455,
         "RepaymentsPctRevenue": 0.0332,
-        "CashLeftAfterDeposit": -3329.5959
+        "CashLeftAfterDeposit": -2806.8498
       }
     },
     {
@@ -264,7 +264,7 @@
       "metrics": {
         "PaybackMonths": 10.8333,
         "RepaymentsPctRevenue": 0.0126,
-        "CashLeftAfterDeposit": 2970.4041
+        "CashLeftAfterDeposit": 3493.1502
       }
     },
     {
@@ -274,7 +274,7 @@
       "metrics": {
         "PaybackMonths": 19.2308,
         "RepaymentsPctRevenue": 0.019,
-        "CashLeftAfterDeposit": 3020.4041
+        "CashLeftAfterDeposit": 3543.1502
       }
     },
     {
@@ -293,7 +293,7 @@
       "fails": 1,
       "metrics": {
         "ScenarioSalesVsBreakEven": -508.4673,
-        "ScenarioCashWeeks": 126.1841,
+        "ScenarioCashWeeks": 132.4998,
         "LargestClientShare": 0.0446
       }
     },
@@ -303,7 +303,7 @@
       "fails": 1,
       "metrics": {
         "ScenarioSalesVsBreakEven": -2405.8431,
-        "ScenarioCashWeeks": 26.6686,
+        "ScenarioCashWeeks": 28.0034,
         "LargestClientShare": 0.0446
       }
     },
@@ -313,7 +313,7 @@
       "fails": 1,
       "metrics": {
         "ScenarioSalesVsBreakEven": -4303.2188,
-        "ScenarioCashWeeks": 14.9099,
+        "ScenarioCashWeeks": 15.6561,
         "LargestClientShare": 0.0446
       }
     }
