@@ -1320,7 +1320,7 @@ EX001318,Bill,2026-11-25,2026-11-25,Northbridge Bookkeeping,412,Monthly,385.64,3
 EX001319,Bill,2026-11-28,2026-11-28,Equipment Hire WA,312,Carpet extractor hire SPC-1141,58.92,5.89,,2026-11-28
 EX001320,Bill,2026-11-28,2026-11-28,Google Ads,400,Monthly,321.37,32.14,,2026-11-28
 EX001321,Bill,2026-11-28,2026-11-28,Bank & card terminal fees,404,Monthly,68.56,0.0,,2026-11-28
-EX001322,Bill,2026-11-29,2026-12-29,Perth Clean Supply Co,310,Weekly supplies,189.7,18.97,,
+EX001322,Bill,2026-11-29,2026-12-29,Perth Clean Supply Co,310,Weekly supplies,189.7,18.97,,2026-12-25
 EX001323,Bill,2026-11-29,2026-12-29,WA Hygiene Wholesale,311,Weekly supplies,62.02,6.2,,
 EX001324,Bill,2026-11-29,2026-12-29,SafeWorks Supplies,313,Weekly supplies,30.69,3.07,,
 EX001325,Bill,2026-11-29,2026-12-06,Fleet fuel card,314,Weekly supplies,260.67,26.07,,2026-12-06
@@ -1393,3 +1393,4 @@ EX001391,Payroll,2026-12-20,2026-12-20,Payroll - Sam,477,Field wages,842.2,0.0,S
 EX001392,Payroll,2026-12-20,2026-12-20,Payroll - Jess,478,Super & on-costs,87.91,0.0,S03,
 EX001393,Payroll,2026-12-20,2026-12-20,Payroll - Priya,478,Super & on-costs,75.1,0.0,S02,
 EX001394,Payroll,2026-12-20,2026-12-20,Payroll - Sam,478,Super & on-costs,125.0,0.0,S01,
+EX001395,Bill,2026-12-25,2026-12-25,Northbridge Bookkeeping,412,Monthly,385.64,38.56,,2026-12-25
