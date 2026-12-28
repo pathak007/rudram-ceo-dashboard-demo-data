@@ -1336,7 +1336,7 @@ EX001334,Payroll,2026-11-29,2026-11-29,Payroll - Priya,478,Super & on-costs,95.2
 EX001335,Payroll,2026-11-29,2026-11-29,Payroll - Sam,478,Super & on-costs,129.81,0.0,S01,
 EX001336,Bill,2026-11-30,2026-12-30,Perth Clean Supply Co,310,Weekly supplies,2.94,0.29,,
 EX001337,Bill,2026-11-30,2026-12-30,WA Hygiene Wholesale,311,Weekly supplies,0.89,0.09,,
-EX001338,Bill,2026-11-30,2026-12-30,SafeWorks Supplies,313,Weekly supplies,0.88,0.09,,
+EX001338,Bill,2026-11-30,2026-12-30,SafeWorks Supplies,313,Weekly supplies,0.88,0.09,,2026-12-27
 EX001339,Bill,2026-11-30,2026-12-07,Fleet fuel card,314,Weekly supplies,7.45,0.75,,2026-12-07
 EX001340,Payroll,2026-11-30,2026-11-30,Payroll - Priya,477,Field wages,83.07,0.0,S02,
 EX001341,Payroll,2026-11-30,2026-11-30,Payroll - Priya,478,Super & on-costs,12.33,0.0,S02,
@@ -1381,7 +1381,7 @@ EX001379,Bill,2026-12-19,2026-12-19,Equipment Hire WA,312,Carpet extractor hire 
 EX001380,Bill,2026-12-20,2027-01-19,Perth Clean Supply Co,310,Weekly supplies,130.71,13.07,,
 EX001381,Bill,2026-12-20,2027-01-19,WA Hygiene Wholesale,311,Weekly supplies,50.53,5.05,,
 EX001382,Bill,2026-12-20,2027-01-19,SafeWorks Supplies,313,Weekly supplies,22.16,2.22,,
-EX001383,Bill,2026-12-20,2026-12-27,Fleet fuel card,314,Weekly supplies,203.03,20.3,,
+EX001383,Bill,2026-12-20,2026-12-27,Fleet fuel card,314,Weekly supplies,203.03,20.3,,2026-12-27
 EX001384,Bill,2026-12-20,2026-12-20,Uniforms & sundries,461,Monthly,80.34,8.03,,2026-12-20
 EX001385,Payroll,2026-12-20,2026-12-20,Payroll - Tom,475,Field wages,253.89,0.0,S04,
 EX001386,Payroll,2026-12-20,2026-12-20,Payroll - Zara,475,Field wages,626.28,0.0,S07,
@@ -1394,3 +1394,15 @@ EX001392,Payroll,2026-12-20,2026-12-20,Payroll - Jess,478,Super & on-costs,87.91
 EX001393,Payroll,2026-12-20,2026-12-20,Payroll - Priya,478,Super & on-costs,75.1,0.0,S02,
 EX001394,Payroll,2026-12-20,2026-12-20,Payroll - Sam,478,Super & on-costs,125.0,0.0,S01,
 EX001395,Bill,2026-12-25,2026-12-25,Northbridge Bookkeeping,412,Monthly,385.64,38.56,,2026-12-25
+EX001396,Bill,2026-12-27,2027-01-26,Perth Clean Supply Co,310,Weekly supplies,51.92,5.19,,
+EX001397,Bill,2026-12-27,2027-01-26,WA Hygiene Wholesale,311,Weekly supplies,23.16,2.32,,
+EX001398,Bill,2026-12-27,2027-01-26,SafeWorks Supplies,313,Weekly supplies,10.08,1.01,,
+EX001399,Bill,2026-12-27,2027-01-03,Fleet fuel card,314,Weekly supplies,105.28,10.53,,
+EX001400,Payroll,2026-12-27,2026-12-27,Payroll - Zara,475,Field wages,355.46,0.0,S07,
+EX001401,Payroll,2026-12-27,2026-12-27,Payroll - Zara,476,Super & on-costs,52.89,0.0,S07,
+EX001402,Payroll,2026-12-27,2026-12-27,Payroll - Jess,477,Field wages,321.74,0.0,S03,
+EX001403,Payroll,2026-12-27,2026-12-27,Payroll - Priya,477,Field wages,415.34,0.0,S02,
+EX001404,Payroll,2026-12-27,2026-12-27,Payroll - Sam,477,Field wages,291.53,0.0,S01,
+EX001405,Payroll,2026-12-27,2026-12-27,Payroll - Jess,478,Super & on-costs,47.75,0.0,S03,
+EX001406,Payroll,2026-12-27,2026-12-27,Payroll - Priya,478,Super & on-costs,61.65,0.0,S02,
+EX001407,Payroll,2026-12-27,2026-12-27,Payroll - Sam,478,Super & on-costs,43.27,0.0,S01,
