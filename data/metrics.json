@@ -1,22 +1,17 @@
 {
-  "as_at": "2026-12-30",
-  "window_start": "2026-08-01",
-  "window_end": "2026-11-30",
-  "period_label": "Aug\u2013Nov 2026 \u00b7 example business \u00b7 updated daily",
-  "generated": "2026-12-31 09:16",
+  "as_at": "2026-12-31",
+  "window_start": "2026-09-01",
+  "window_end": "2026-12-31",
+  "period_label": "Sep\u2013Dec 2026 \u00b7 example business \u00b7 updated daily",
+  "generated": "2027-01-01 09:35",
   "big_picture": {
-    "revenue": 75895.03,
-    "net_profit": 4129.56,
-    "profit_margin": 0.0544,
-    "average_clean_value": 179.4209,
-    "cleans": 423,
-    "leads_won_pct": 0.4308,
+    "revenue": 77410.35,
+    "net_profit": 4588.14,
+    "profit_margin": 0.0593,
+    "average_clean_value": 181.7144,
+    "cleans": 426,
+    "leads_won_pct": 0.4359,
     "months": [
-      {
-        "month": "Aug",
-        "revenue": 17939.08,
-        "net_profit": 1173.83
-      },
       {
         "month": "Sep",
         "revenue": 20460.91,
@@ -31,101 +26,113 @@
         "month": "Nov",
         "revenue": 19245.04,
         "net_profit": 2033.07
+      },
+      {
+        "month": "Dec",
+        "revenue": 19454.4,
+        "net_profit": 1632.41
       }
     ],
     "revenue_by_client_type": {
-      "Residential": 44560.92,
-      "Commercial": 10984.25,
-      "End of Lease": 8875.0,
-      "NDIS / Support": 7704.14,
-      "Strata / Body Corporate": 3770.72
+      "Residential": 44218.08,
+      "End of Lease": 10935.0,
+      "Commercial": 9779.75,
+      "NDIS / Support": 8235.46,
+      "Strata / Body Corporate": 4242.06
     }
   },
   "money": {
-    "labour": 49178.3,
-    "consumables": 6832.5,
+    "labour": 50076.39,
+    "consumables": 6991.15,
     "overheads": 15754.67,
     "by_service": {
       "Regular / Recurring Clean": {
-        "revenue": 32105.92,
-        "labour": 23218.09,
-        "consumables": 2786.47,
-        "overheads": 6664.7075,
-        "profit": -563.3475,
-        "margin": -0.0175,
-        "labour_share": 0.7232
+        "revenue": 32613.08,
+        "labour": 23228.39,
+        "consumables": 2816.78,
+        "overheads": 6637.4627,
+        "profit": -69.5527,
+        "margin": -0.0021,
+        "labour_share": 0.7122
       },
       "Commercial Contract": {
-        "revenue": 13294.97,
-        "labour": 7304.89,
-        "consumables": 1051.69,
-        "overheads": 2759.8364,
-        "profit": 2178.5536,
-        "margin": 0.1639,
-        "labour_share": 0.5494
+        "revenue": 13051.81,
+        "labour": 7113.0,
+        "consumables": 1026.68,
+        "overheads": 2656.3239,
+        "profit": 2255.8061,
+        "margin": 0.1728,
+        "labour_share": 0.545
       },
       "End of Lease": {
-        "revenue": 8875.0,
-        "labour": 6036.58,
-        "consumables": 746.25,
-        "overheads": 1842.3169,
-        "profit": 249.8531,
-        "margin": 0.0282,
-        "labour_share": 0.6802
-      },
-      "Carpet / Window / Deep Clean": {
-        "revenue": 8220.0,
-        "labour": 3445.99,
-        "consumables": 1164.52,
-        "overheads": 1706.3487,
-        "profit": 1903.1413,
-        "margin": 0.2315,
-        "labour_share": 0.4192
+        "revenue": 10935.0,
+        "labour": 7650.9,
+        "consumables": 943.12,
+        "overheads": 2225.5075,
+        "profit": 115.4725,
+        "margin": 0.0106,
+        "labour_share": 0.6997
       },
       "NDIS / Support Clean": {
-        "revenue": 7704.14,
-        "labour": 5392.01,
-        "consumables": 660.22,
-        "overheads": 1599.2639,
-        "profit": 52.6461,
-        "margin": 0.0068,
-        "labour_share": 0.6999
+        "revenue": 8235.46,
+        "labour": 5808.35,
+        "consumables": 707.98,
+        "overheads": 1676.0931,
+        "profit": 43.0369,
+        "margin": 0.0052,
+        "labour_share": 0.7053
+      },
+      "Carpet / Window / Deep Clean": {
+        "revenue": 7280.0,
+        "labour": 2932.13,
+        "consumables": 1107.5,
+        "overheads": 1481.6365,
+        "profit": 1758.7335,
+        "margin": 0.2416,
+        "labour_share": 0.4028
       },
       "One-off / Ad-hoc": {
-        "revenue": 5695.0,
-        "labour": 3780.74,
-        "consumables": 423.35,
-        "overheads": 1182.1966,
-        "profit": 308.7134,
-        "margin": 0.0542,
-        "labour_share": 0.6639
+        "revenue": 5295.0,
+        "labour": 3343.62,
+        "consumables": 389.09,
+        "overheads": 1077.6463,
+        "profit": 484.6437,
+        "margin": 0.0915,
+        "labour_share": 0.6315
       }
     }
   },
   "job_check": {
-    "quoted_cost": 50258.06,
-    "actual_cost": 56010.8,
-    "over_quote_pct": 0.1145,
-    "cleans_over_budget": 289,
-    "cleans": 423,
-    "revenue_per_paid_hour": 55.6109,
-    "overrun": 5752.74,
+    "quoted_cost": 51132.0,
+    "actual_cost": 57067.54,
+    "over_quote_pct": 0.1161,
+    "cleans_over_budget": 296,
+    "cleans": 426,
+    "revenue_per_paid_hour": 55.731,
+    "overrun": 5935.54,
     "by_service": {
-      "One-off / Ad-hoc": 0.2244,
+      "One-off / Ad-hoc": 0.158,
       "Commercial Contract": 0.088,
-      "End of Lease": 0.2563,
-      "NDIS / Support Clean": 0.0184,
-      "Regular / Recurring Clean": 0.0992,
-      "Carpet / Window / Deep Clean": 0.1123
+      "End of Lease": 0.294,
+      "NDIS / Support Clean": 0.0258,
+      "Regular / Recurring Clean": 0.0941,
+      "Carpet / Window / Deep Clean": 0.1132
     },
     "by_cleaner": {
-      "Sam": 0.0765,
-      "Priya": 0.0752,
-      "Jess": 0.0171,
-      "Tom": 0.28,
-      "Zara": 0.3672
+      "Sam": 0.089,
+      "Priya": 0.0729,
+      "Jess": 0.0264,
+      "Tom": 0.272,
+      "Zara": 0.3303
     },
     "top5": [
+      {
+        "job": "EOL-1092 4x2 house, Victoria Park",
+        "cleaner": "Zara",
+        "quoted": 336.69,
+        "actual": 535.48,
+        "cause": "extra areas requested"
+      },
       {
         "job": "EOL-1071 3x2 house, Belmont",
         "cleaner": "Zara",
@@ -134,17 +141,10 @@
         "cause": "2 extra hours"
       },
       {
-        "job": "ADH-1079 One-off spring clean, Scarborough",
-        "cleaner": "Tom",
-        "quoted": 142.1,
-        "actual": 288.36,
-        "cause": "site larger than quoted"
-      },
-      {
-        "job": "EOL-1067 2-bed unit, West Perth",
+        "job": "EOL-1089 2-bed unit, Maylands",
         "cleaner": "Zara",
-        "quoted": 228.28,
-        "actual": 372.76,
+        "quoted": 238.13,
+        "actual": 386.96,
         "cause": "extra areas requested"
       },
       {
@@ -155,86 +155,86 @@
         "cause": "2 extra hours"
       },
       {
-        "job": "ADH-1078 Office one-off clean, East Perth",
+        "job": "EOL-1095 3x2 house, Maylands",
         "cleaner": "Zara",
-        "quoted": 142.1,
-        "actual": 281.4,
-        "cause": "2 extra hours"
+        "quoted": 277.56,
+        "actual": 420.39,
+        "cause": "return visit for re-clean"
       }
     ]
   },
   "team": {
-    "paid_hours": 1364.75,
-    "time_on_cleans": 0.8033,
-    "labour_pct_revenue": 0.648,
-    "revenue_per_hour": 55.6109,
+    "paid_hours": 1389.0,
+    "time_on_cleans": 0.8072,
+    "labour_pct_revenue": 0.6469,
+    "revenue_per_hour": 55.731,
     "target": 57.0,
-    "sites_per_cleaner_day": 2.3368,
+    "sites_per_cleaner_day": 2.3264,
     "cleaners": {
       "Sam": {
-        "hours": 343.0,
-        "revenue": 20443.194,
-        "revenue_per_hour": 59.6011,
-        "over_quote": 0.0765
+        "hours": 359.5,
+        "revenue": 21222.1804,
+        "revenue_per_hour": 59.0325,
+        "over_quote": 0.089
       },
       "Priya": {
-        "hours": 340.25,
-        "revenue": 17827.8892,
-        "revenue_per_hour": 52.3964,
-        "over_quote": 0.0752
+        "hours": 329.5,
+        "revenue": 17320.9961,
+        "revenue_per_hour": 52.5675,
+        "over_quote": 0.0729
       },
       "Jess": {
-        "hours": 356.25,
-        "revenue": 20841.5159,
-        "revenue_per_hour": 58.5025,
-        "over_quote": 0.0171
+        "hours": 368.0,
+        "revenue": 21354.4256,
+        "revenue_per_hour": 58.0283,
+        "over_quote": 0.0264
       },
       "Tom": {
-        "hours": 141.5,
-        "revenue": 7512.6063,
-        "revenue_per_hour": 53.0926,
-        "over_quote": 0.28
+        "hours": 136.75,
+        "revenue": 7494.8563,
+        "revenue_per_hour": 54.807,
+        "over_quote": 0.272
       },
       "Zara": {
-        "hours": 183.75,
-        "revenue": 9269.8246,
-        "revenue_per_hour": 50.448,
-        "over_quote": 0.3672
+        "hours": 195.25,
+        "revenue": 10017.8917,
+        "revenue_per_hour": 51.308,
+        "over_quote": 0.3303
       }
     }
   },
   "cash": {
-    "cash_in_bank": 27487.13,
-    "owed_to_you": 6737.23,
-    "overdue_invoices": 15,
-    "tax_set_aside": 6461.3316,
-    "next_30_days": 15173.3571,
-    "safe_owner_pay": 5852.4413,
+    "cash_in_bank": 25887.64,
+    "owed_to_you": 12591.29,
+    "overdue_invoices": 17,
+    "tax_set_aside": 6965.2248,
+    "next_30_days": 15700.6615,
+    "safe_owner_pay": 3221.7537,
     "aged": {
-      "0-30 days": 3568.09,
-      "31-60 days": 1194.94,
-      "61-90 days": 788.78,
+      "0-30 days": 7574.49,
+      "31-60 days": 2542.98,
+      "61-90 days": 1288.4,
       "90+ days": 1185.42
     },
     "forecast": [
-      28790.8262,
-      30094.5223,
-      31398.2185,
-      32701.9146,
-      30150.5497,
-      31454.2459,
-      32757.942,
-      34061.6382,
-      28904.0027,
-      30207.6989,
-      31511.395,
-      32815.0912,
-      34118.7874
+      27005.5408,
+      28123.4415,
+      29241.3423,
+      26245.7437,
+      27363.6444,
+      28481.5452,
+      29599.446,
+      30717.3468,
+      24870.0227,
+      25987.9235,
+      27105.8243,
+      28223.725,
+      29341.6258
     ],
     "minimum_cash": 10000.0,
-    "avg_monthly_sales": 18973.7575,
-    "break_even": 17584.8491,
-    "drop_to_loss": 0.0732
+    "avg_monthly_sales": 19352.5875,
+    "break_even": 17808.5789,
+    "drop_to_loss": 0.0798
   },
   "afford": [
     {
@@ -242,8 +242,8 @@
       "status": "Not yet",
       "fails": 2,
       "metrics": {
-        "CashBufferWeeks": 7.7637,
-        "LabourPctRevenue": 0.648,
+        "CashBufferWeeks": 7.0664,
+        "LabourPctRevenue": 0.6469,
         "TimeOnCleansMin3M": 0.7997
       }
     },
@@ -253,8 +253,8 @@
       "fails": 2,
       "metrics": {
         "PaybackMonths": 34.5455,
-        "RepaymentsPctRevenue": 0.0332,
-        "CashLeftAfterDeposit": -1747.5587
+        "RepaymentsPctRevenue": 0.0325,
+        "CashLeftAfterDeposit": -4378.2463
       }
     },
     {
@@ -263,8 +263,8 @@
       "fails": 0,
       "metrics": {
         "PaybackMonths": 10.8333,
-        "RepaymentsPctRevenue": 0.0126,
-        "CashLeftAfterDeposit": 4552.4413
+        "RepaymentsPctRevenue": 0.0123,
+        "CashLeftAfterDeposit": 1921.7537
       }
     },
     {
@@ -273,8 +273,8 @@
       "fails": 1,
       "metrics": {
         "PaybackMonths": 19.2308,
-        "RepaymentsPctRevenue": 0.019,
-        "CashLeftAfterDeposit": 4602.4413
+        "RepaymentsPctRevenue": 0.0186,
+        "CashLeftAfterDeposit": 1971.7537
       }
     },
     {
@@ -282,48 +282,48 @@
       "status": "Not yet",
       "fails": 2,
       "metrics": {
-        "WorstServiceMargin": -0.0175,
-        "OverQuotePct": 0.1145,
-        "BestServiceMargin": 0.2315
+        "WorstServiceMargin": -0.0021,
+        "OverQuotePct": 0.1161,
+        "BestServiceMargin": 0.2416
       }
     },
     {
-      "card": "What if sales drop 10%? (sales $17.1K/month vs break-even $17.6K)",
+      "card": "What if sales drop 10%? (sales $17.4K/month vs break-even $17.8K)",
       "status": "Watch",
       "fails": 1,
       "metrics": {
-        "ScenarioSalesVsBreakEven": -508.4673,
-        "ScenarioCashWeeks": 126.4151,
-        "LargestClientShare": 0.0446
+        "ScenarioSalesVsBreakEven": -391.2502,
+        "ScenarioCashWeeks": 133.0219,
+        "LargestClientShare": 0.0463
       }
     },
     {
-      "card": "What if sales drop 20%? (sales $15.2K/month vs break-even $17.6K)",
+      "card": "What if sales drop 20%? (sales $15.5K/month vs break-even $17.8K)",
       "status": "Watch",
       "fails": 1,
       "metrics": {
-        "ScenarioSalesVsBreakEven": -2405.8431,
-        "ScenarioCashWeeks": 26.7174,
-        "LargestClientShare": 0.0446
+        "ScenarioSalesVsBreakEven": -2326.5089,
+        "ScenarioCashWeeks": 22.3704,
+        "LargestClientShare": 0.0463
       }
     },
     {
-      "card": "What if sales drop 30%? (sales $13.3K/month vs break-even $17.6K)",
-      "status": "Watch",
-      "fails": 1,
+      "card": "What if sales drop 30%? (sales $13.5K/month vs break-even $17.8K)",
+      "status": "Not yet",
+      "fails": 2,
       "metrics": {
-        "ScenarioSalesVsBreakEven": -4303.2188,
-        "ScenarioCashWeeks": 14.9372,
-        "LargestClientShare": 0.0446
+        "ScenarioSalesVsBreakEven": -4261.7677,
+        "ScenarioCashWeeks": 12.212,
+        "LargestClientShare": 0.0463
       }
     }
   ],
   "retention": {
     "recurring_contract_value": 13311.11,
-    "client_retention": 0.9667,
-    "contracts_won": 4,
+    "client_retention": 0.9677,
+    "contracts_won": 3,
     "contracts_lost": 1,
-    "largest_client_share": 0.0446,
+    "largest_client_share": 0.0463,
     "largest_client": "Cityside Dental"
   }
 }

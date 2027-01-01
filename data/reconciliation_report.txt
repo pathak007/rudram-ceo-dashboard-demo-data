@@ -1,158 +1,158 @@
-Demo Cleaning Co Pty Ltd  |  Aug–Nov 2026 · example business · updated daily  |  window 2026-08-01 to 2026-11-30  |  as at 2026-12-30  |  generated 2026-12-31 09:16
+Demo Cleaning Co Pty Ltd  |  Sep–Dec 2026 · example business · updated daily  |  window 2026-09-01 to 2026-12-31  |  as at 2026-12-31  |  generated 2027-01-01 09:35
 
 ==============================================================================
 1. THE BIG PICTURE  ·  How's the business going?
 ==============================================================================
-  Total revenue      $75.9K
-  Net profit         $4.1K
-  Profit margin      5.4%
-  Average clean value $179   (423 cleans)
-  Leads won          43%   (84 won of 195 decided)
-  Revenue by month   Aug $17.9K  Sep $20.5K  Oct $18.3K  Nov $19.2K
+  Total revenue      $77.4K
+  Net profit         $4.6K
+  Profit margin      5.9%
+  Average clean value $182   (426 cleans)
+  Leads won          44%   (85 won of 195 decided)
+  Revenue by month   Sep $20.5K  Oct $18.3K  Nov $19.2K  Dec $19.5K
   Revenue by client type:
-     Residential                $44.6K · 59%
-     Commercial                 $11.0K · 14%
-     End of Lease               $8.9K · 12%
-     NDIS / Support             $7.7K · 10%
-     Strata / Body Corporate    $3.8K · 5%
-  Profit by month    Aug $1.2K  Sep $0.2K  Oct $0.8K  Nov $2.0K
+     Residential                $44.2K · 57%
+     End of Lease               $10.9K · 14%
+     Commercial                 $9.8K · 13%
+     NDIS / Support             $8.2K · 11%
+     Strata / Body Corporate    $4.2K · 5%
+  Profit by month    Sep $0.2K  Oct $0.8K  Nov $2.0K  Dec $1.6K
   What your numbers are saying:
-   1. Sep was your best month for sales at $20.5K, up 14% on Aug.
-   2. But profit is drifting down, from $1.2K to $2.0K, while sales went up. Costs are growing faster than revenue.
+   1. Sep was your best month for sales at $20.5K.
+   2. But profit is drifting down, from $0.2K to $1.6K, while sales held flat. Costs are growing faster than revenue.
    3. Regular / Recurring Clean is your biggest service type and it loses money once overheads are counted. See Where the Money's Made.
 
 ==============================================================================
 2. WHERE THE MONEY'S MADE  ·  Which work is actually worth doing?
 ==============================================================================
-  Revenue $75.9K | Labour $49.2K | Consumables $6.8K | Overheads $15.8K | Net profit $4.1K
+  Revenue $77.4K | Labour $50.1K | Consumables $7.0K | Overheads $15.8K | Net profit $4.6K
   Service type                     Revenue    Labour   Consum.    Overh.    Profit  Margin   Lab%
-  Regular / Recurring Clean         $32.1K    $23.2K     $2.8K     $6.7K     $-563     -2%    72%
-  Commercial Contract               $13.3K     $7.3K     $1.1K     $2.8K    $2,179     16%    55%
-  End of Lease                       $8.9K     $6.0K     $0.7K     $1.8K      $250      3%    68%
-  Carpet / Window / Deep Clean       $8.2K     $3.4K     $1.2K     $1.7K    $1,903     23%    42%
-  NDIS / Support Clean               $7.7K     $5.4K     $0.7K     $1.6K       $53      1%    70%
-  One-off / Ad-hoc                   $5.7K     $3.8K     $0.4K     $1.2K      $309      5%    66%
-  Total                             $75.9K    $49.2K     $6.8K    $15.8K    $4,130      5%
-  Insight: Every regular / recurring clean costs you money once overheads are counted. Carpet / Window / Deep Clean keeps 23c of every dollar.
-  Insight: Regular / Recurring Clean labour eats 72c of every dollar before consumables or overheads. That's a pricing problem, not a busy-ness problem.
+  Regular / Recurring Clean         $32.6K    $23.2K     $2.8K     $6.6K      $-70     -0%    71%
+  Commercial Contract               $13.1K     $7.1K     $1.0K     $2.7K    $2,256     17%    54%
+  End of Lease                      $10.9K     $7.7K     $0.9K     $2.2K      $115      1%    70%
+  NDIS / Support Clean               $8.2K     $5.8K     $0.7K     $1.7K       $43      1%    71%
+  Carpet / Window / Deep Clean       $7.3K     $2.9K     $1.1K     $1.5K    $1,759     24%    40%
+  One-off / Ad-hoc                   $5.3K     $3.3K     $0.4K     $1.1K      $485      9%    63%
+  Total                             $77.4K    $50.1K     $7.0K    $15.8K    $4,588      6%
+  Insight: Every regular / recurring clean costs you money once overheads are counted. Carpet / Window / Deep Clean keeps 24c of every dollar.
+  Insight: Regular / Recurring Clean labour eats 71c of every dollar before consumables or overheads. That's a pricing problem, not a busy-ness problem.
 
 ==============================================================================
 3. JOB CHECK  ·  Are we pricing our cleans right?
 ==============================================================================
-  Quoted cost $50.3K | Actual cost $56.0K | Over quote +11% | Cleans over budget 289 of 423 | Revenue per labour hour $56
+  Quoted cost $51.1K | Actual cost $57.1K | Over quote +12% | Cleans over budget 296 of 426 | Revenue per labour hour $56
   Quoted vs actual by service type:
-     End of Lease                      $5.4K vs    $6.8K  +26%
-     One-off / Ad-hoc                  $3.4K vs    $4.2K  +22%
-     Carpet / Window / Deep Clean      $4.1K vs    $4.6K  +11%
-     Regular / Recurring Clean        $23.7K vs   $26.0K  +10%
-     Commercial Contract               $7.7K vs    $8.4K  +9%
-     NDIS / Support Clean              $5.9K vs    $6.1K  +2%
+     End of Lease                      $6.6K vs    $8.6K  +29%
+     One-off / Ad-hoc                  $3.2K vs    $3.7K  +16%
+     Carpet / Window / Deep Clean      $3.6K vs    $4.0K  +11%
+     Regular / Recurring Clean        $23.8K vs   $26.0K  +9%
+     Commercial Contract               $7.5K vs    $8.1K  +9%
+     NDIS / Support Clean              $6.4K vs    $6.5K  +3%
   Over budget by cleaner:
-     Zara       (Casual     ) +37%
-     Tom        (Casual     ) +28%
-     Sam        (Team Leader) +8%
-     Priya      (Cleaner    ) +8%
-     Jess       (Cleaner    ) +2%
+     Zara       (Casual     ) +33%
+     Tom        (Casual     ) +27%
+     Sam        (Team Leader) +9%
+     Priya      (Cleaner    ) +7%
+     Jess       (Cleaner    ) +3%
   The 5 cleans that cost you most:
+     EOL-1092 4x2 house, Victoria Park                End of Lease       Zara      $337    $535 + 59%  extra areas requested
      EOL-1071 3x2 house, Belmont                      End of Lease       Zara      $268    $428 + 60%  2 extra hours
-     ADH-1079 One-off spring clean, Scarborough       One-off / Ad-hoc   Tom       $142    $288 +103%  site larger than quoted
-     EOL-1067 2-bed unit, West Perth                  End of Lease       Zara      $228    $373 + 63%  extra areas requested
+     EOL-1089 2-bed unit, Maylands                    End of Lease       Zara      $238    $387 + 62%  extra areas requested
      EOL-1083 3x2 house, Dianella                     End of Lease       Sam       $278    $421 + 52%  2 extra hours
-     ADH-1078 Office one-off clean, East Perth        One-off / Ad-hoc   Zara      $142    $281 + 98%  2 extra hours
-  Insight: Cleans ran $5.8K over quote, more than your whole profit for the period ($4.1K). Fix the quote and the profit follows.
+     EOL-1095 3x2 house, Maylands                     End of Lease       Zara      $278    $420 + 51%  return visit for re-clean
+  Insight: Cleans ran $5.9K over quote, more than your whole profit for the period ($4.6K). Fix the quote and the profit follows.
 
 ==============================================================================
 4. TEAM & TIME  ·  Are we getting the most from our people?
 ==============================================================================
-  Hours worked 1,365 | % time on cleans 80.3% | Labour % of revenue 65% | Revenue per hour $56 | Avg sites per cleaner per day 2.3
-     Aug: 327 hrs, 79.6% on cleans
+  Hours worked 1,389 | % time on cleans 80.7% | Labour % of revenue 65% | Revenue per hour $56 | Avg sites per cleaner per day 2.3
      Sep: 370 hrs, 80.9% on cleans
      Oct: 331 hrs, 80.0% on cleans
      Nov: 338 hrs, 80.8% on cleans
+     Dec: 351 hrs, 81.3% on cleans
   Who's earning what (target $57/hr):
-     Jess        356 hrs    $20.8K    $59/hr  over quote +2%
-     Sam         343 hrs    $20.4K    $60/hr  over quote +8%
-     Priya       340 hrs    $17.8K    $52/hr  over quote +8%
-     Zara        184 hrs     $9.3K    $50/hr  over quote +37%
-     Tom         142 hrs     $7.5K    $53/hr  over quote +28%
-  Insight: Only 80% of paid time is spent cleaning. Revenue per hour is $56 against a $57 target. The gap is travel and pricing, not effort.
+     Jess        368 hrs    $21.4K    $58/hr  over quote +3%
+     Sam         360 hrs    $21.2K    $59/hr  over quote +9%
+     Priya       330 hrs    $17.3K    $53/hr  over quote +7%
+     Zara        195 hrs    $10.0K    $51/hr  over quote +33%
+     Tom         137 hrs     $7.5K    $55/hr  over quote +27%
+  Insight: Only 81% of paid time is spent cleaning. Revenue per hour is $56 against a $57 target. The gap is travel and pricing, not effort.
 
 ==============================================================================
 5. CASH & MY PAY  ·  What's in the bank, what's owed, what can I take?
 ==============================================================================
-  Cash in bank $27.5K | Owed to you $6.7K | Overdue invoices 15 | Tax & BAS set aside $6.5K | Safe owner's pay $5.9K
-  Who owes you, and for how long:  0-30 days $3,568  31-60 days $1,195  61-90 days $789  90+ days $1,185
-  Tax set-aside: GST collected $4,745 - GST paid $966 + PAYGW $2,682 (since 2026-10-01)
-  Cash next 13 weeks (min $10,000; BAS $6,461 in the forecast): 28.8 30.1 31.4 32.7 30.2 31.5 32.8 34.1 28.9 30.2 31.5 32.8 34.1
-  Sales vs break-even: average sales $19.0K/month, break-even $17.6K (fixed $13.1K/month, contribution margin 74%)
-  Insight: You're only $1.4K a month above break-even. A 7% drop in sales and you're running at a loss.
-  Safe pay card: cash $27,487 - tax & BAS $6,461 - next 30 days' bills & wages $15,173 = $5,852
+  Cash in bank $25.9K | Owed to you $12.6K | Overdue invoices 17 | Tax & BAS set aside $7.0K | Safe owner's pay $3.2K
+  Who owes you, and for how long:  0-30 days $7,574  31-60 days $2,543  61-90 days $1,288  90+ days $1,185
+  Tax set-aside: GST collected $5,084 - GST paid $980 + PAYGW $2,862 (since 2026-10-01)
+  Cash next 13 weeks (min $10,000; BAS $6,965 in the forecast): 27.0 28.1 29.2 26.2 27.4 28.5 29.6 30.7 24.9 26.0 27.1 28.2 29.3
+  Sales vs break-even: average sales $19.4K/month, break-even $17.8K (fixed $13.2K/month, contribution margin 74%)
+  Insight: You're only $1.5K a month above break-even. An 8% drop in sales and you're running at a loss.
+  Safe pay card: cash $25,888 - tax & BAS $6,965 - next 30 days' bills & wages $15,701 = $3,222
 
 ==============================================================================
 6. CAN I AFFORD IT?  ·  What must be true before you hire, spend, discount or invest?
 ==============================================================================
-  Safe owner's pay $5,852  (cash $27,487, less tax & BAS $6,461, less next 30 days $15,173)
+  Safe owner's pay $3,222  (cash $25,888, less tax & BAS $6,965, less next 30 days $15,701)
   Can we hire another cleaner?  →  Not yet
-     ⊖ CashBufferWeeks            actual 7.764  >= 8.0
-     ⊖ LabourPctRevenue           actual 0.648  <= 0.55
+     ⊖ CashBufferWeeks            actual 7.066  >= 8.0
+     ⊖ LabourPctRevenue           actual 0.647  <= 0.55
      ✓ TimeOnCleansMin3M          actual 0.800  >= 0.75
   Can we buy the van ($38,000)?  →  Not yet
      ⊖ PaybackMonths              actual 34.545  <= 18.0
      ✓ RepaymentsPctRevenue       actual 0.033  <= 0.06
-     ⊖ CashLeftAfterDeposit       actual -1,747.559  >= 0.0
+     ⊖ CashLeftAfterDeposit       actual -4,378.246  >= 0.0
   Can we buy the extractor ($6,500)?  →  Ready
      ✓ PaybackMonths              actual 10.833  <= 18.0
-     ✓ RepaymentsPctRevenue       actual 0.013  <= 0.06
-     ✓ CashLeftAfterDeposit       actual 4,552.441  >= 0.0
+     ✓ RepaymentsPctRevenue       actual 0.012  <= 0.06
+     ✓ CashLeftAfterDeposit       actual 1,921.754  >= 0.0
   Can we buy the scrubber ($12,500)?  →  Watch
      ⊖ PaybackMonths              actual 19.231  <= 18.0
      ✓ RepaymentsPctRevenue       actual 0.019  <= 0.06
-     ✓ CashLeftAfterDeposit       actual 4,602.441  >= 0.0
+     ✓ CashLeftAfterDeposit       actual 1,971.754  >= 0.0
   Is our pricing working?  →  Not yet
-     ⊖ WorstServiceMargin         actual -0.018  >= 0.15
-     ⊖ OverQuotePct               actual 0.114  <= 0.1
-     ✓ BestServiceMargin          actual 0.232  >= 0.15
+     ⊖ WorstServiceMargin         actual -0.002  >= 0.15
+     ⊖ OverQuotePct               actual 0.116  <= 0.1
+     ✓ BestServiceMargin          actual 0.242  >= 0.15
      (worst = Regular / Recurring Clean, best = Carpet / Window / Deep Clean)
-  What if sales drop 10%? (sales $17.1K/month vs break-even $17.6K)  →  Watch
-     ⊖ ScenarioSalesVsBreakEven   actual -508.467  >= 0.0
-     ✓ ScenarioCashWeeks          actual 126.415  >= 13.0
-     ✓ LargestClientShare         actual 0.045  <= 0.2
-  What if sales drop 20%? (sales $15.2K/month vs break-even $17.6K)  →  Watch
-     ⊖ ScenarioSalesVsBreakEven   actual -2,405.843  >= 0.0
-     ✓ ScenarioCashWeeks          actual 26.717  >= 13.0
-     ✓ LargestClientShare         actual 0.045  <= 0.2
-  What if sales drop 30%? (sales $13.3K/month vs break-even $17.6K)  →  Watch
-     ⊖ ScenarioSalesVsBreakEven   actual -4,303.219  >= 0.0
-     ✓ ScenarioCashWeeks          actual 14.937  >= 13.0
-     ✓ LargestClientShare         actual 0.045  <= 0.2
-     (largest client: Cityside Dental 4.5% of sales)
+  What if sales drop 10%? (sales $17.4K/month vs break-even $17.8K)  →  Watch
+     ⊖ ScenarioSalesVsBreakEven   actual -391.250  >= 0.0
+     ✓ ScenarioCashWeeks          actual 133.022  >= 13.0
+     ✓ LargestClientShare         actual 0.046  <= 0.2
+  What if sales drop 20%? (sales $15.5K/month vs break-even $17.8K)  →  Watch
+     ⊖ ScenarioSalesVsBreakEven   actual -2,326.509  >= 0.0
+     ✓ ScenarioCashWeeks          actual 22.370  >= 13.0
+     ✓ LargestClientShare         actual 0.046  <= 0.2
+  What if sales drop 30%? (sales $13.5K/month vs break-even $17.8K)  →  Not yet
+     ⊖ ScenarioSalesVsBreakEven   actual -4,261.768  >= 0.0
+     ⊖ ScenarioCashWeeks          actual 12.212  >= 13.0
+     ✓ LargestClientShare         actual 0.046  <= 0.2
+     (largest client: Cityside Dental 4.6% of sales)
 
 ==============================================================================
 7. CLIENTS & RETENTION (optional)  ·  Is our client base growing, holding or leaking?
 ==============================================================================
-  Recurring contract value $13.3K/month | Client retention 97% | Contracts won 4 vs lost 1 | Lead conversion 43% | Largest client 4%
-     Aug: won 1, lost 0
+  Recurring contract value $13.3K/month | Client retention 97% | Contracts won 3 vs lost 1 | Lead conversion 44% | Largest client 5%
      Sep: won 2, lost 0
      Oct: won 0, lost 0
      Nov: won 1, lost 1
+     Dec: won 0, lost 0
 
 ==============================================================================
 RECONCILIATION RULES
 ==============================================================================
   [PASS] R1 Invoice lines = job prices (every completed-month job billed once, same amount) 
-  [PASS] R2 Payroll labour = timesheet paid hours x loaded rate (window) ($49,178 vs $49,178)
+  [PASS] R2 Payroll labour = timesheet paid hours x loaded rate (window) ($50,076 vs $50,076)
   [PASS] R3 Timesheet on-site hours = job labour on-site hours (every staff-day) 
-  [PASS] R4 Job labour cost = accounting labour (period) ($49,178 vs $49,178)
-  [PASS] R5 Consumables bills = job consumables (period) ($6,832 vs $6,832)
-  [PASS] R4 Job labour cost = accounting labour (Aug) ($11,803 vs $11,803)
-  [PASS] R5 Consumables bills = job consumables (Aug) ($1,599 vs $1,599)
+  [PASS] R4 Job labour cost = accounting labour (period) ($50,076 vs $50,076)
+  [PASS] R5 Consumables bills = job consumables (period) ($6,991 vs $6,991)
   [PASS] R4 Job labour cost = accounting labour (Sep) ($13,295 vs $13,295)
   [PASS] R5 Consumables bills = job consumables (Sep) ($1,869 vs $1,869)
   [PASS] R4 Job labour cost = accounting labour (Oct) ($11,887 vs $11,887)
   [PASS] R5 Consumables bills = job consumables (Oct) ($1,666 vs $1,666)
   [PASS] R4 Job labour cost = accounting labour (Nov) ($12,194 vs $12,194)
   [PASS] R5 Consumables bills = job consumables (Nov) ($1,699 vs $1,699)
-  [PASS] R6 Job Check actual cost = screen 2 labour + consumables ($56,011 vs $56,011)
+  [PASS] R4 Job labour cost = accounting labour (Dec) ($12,701 vs $12,701)
+  [PASS] R5 Consumables bills = job consumables (Dec) ($1,757 vs $1,757)
+  [PASS] R6 Job Check actual cost = screen 2 labour + consumables ($57,068 vs $57,068)
   [PASS] R7 Net profit identical: tiles, by-service table total, sum of months 
   [PASS] R8 Aged receivable buckets sum to owed to you 
   [PASS] R9 Cash: receipts in bank = paid invoices; closing = opening + transactions 

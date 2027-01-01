@@ -1408,3 +1408,17 @@ EX001406,Payroll,2026-12-27,2026-12-27,Payroll - Priya,478,Super & on-costs,61.6
 EX001407,Payroll,2026-12-27,2026-12-27,Payroll - Sam,478,Super & on-costs,43.27,0.0,S01,
 EX001408,Bill,2026-12-28,2026-12-28,Google Ads,400,Monthly,321.37,32.14,,2026-12-28
 EX001409,Bill,2026-12-28,2026-12-28,Bank & card terminal fees,404,Monthly,68.56,0.0,,2026-12-28
+EX001410,Bill,2026-12-31,2027-01-30,Perth Clean Supply Co,310,Weekly supplies,36.25,3.62,,
+EX001411,Bill,2026-12-31,2027-01-30,WA Hygiene Wholesale,311,Weekly supplies,22.78,2.28,,
+EX001412,Bill,2026-12-31,2027-01-30,SafeWorks Supplies,313,Weekly supplies,7.35,0.73,,
+EX001413,Bill,2026-12-31,2027-01-07,Fleet fuel card,314,Weekly supplies,82.72,8.27,,
+EX001414,Payroll,2026-12-31,2026-12-31,Payroll - Zara,475,Field wages,169.26,0.0,S07,
+EX001415,Payroll,2026-12-31,2026-12-31,Payroll - Zara,476,Super & on-costs,25.19,0.0,S07,
+EX001416,Payroll,2026-12-31,2026-12-31,Payroll - Jess,477,Field wages,336.36,0.0,S03,
+EX001417,Payroll,2026-12-31,2026-12-31,Payroll - Priya,477,Field wages,196.34,0.0,S02,
+EX001418,Payroll,2026-12-31,2026-12-31,Payroll - Sam,477,Field wages,283.43,0.0,S01,
+EX001419,Payroll,2026-12-31,2026-12-31,Payroll - Jess,478,Super & on-costs,49.93,0.0,S03,
+EX001420,Payroll,2026-12-31,2026-12-31,Payroll - Priya,478,Super & on-costs,29.14,0.0,S02,
+EX001421,Payroll,2026-12-31,2026-12-31,Payroll - Sam,478,Super & on-costs,42.07,0.0,S01,
+EX001422,Payroll,2026-12-31,2026-12-31,Payroll - Sam (admin),480,Director admin & quoting,1261.9,0.0,S01,
+EX001423,Payroll,2026-12-31,2026-12-31,Payroll - Sam (admin),481,Director super,145.12,0.0,S01,
