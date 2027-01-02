@@ -1,9 +1,9 @@
 {
-  "as_at": "2026-12-31",
+  "as_at": "2027-01-01",
   "window_start": "2026-09-01",
   "window_end": "2026-12-31",
   "period_label": "Sep\u2013Dec 2026 \u00b7 example business \u00b7 updated daily",
-  "generated": "2027-01-01 09:35",
+  "generated": "2027-01-02 09:29",
   "big_picture": {
     "revenue": 77410.35,
     "net_profit": 4588.14,
@@ -208,28 +208,28 @@
     "owed_to_you": 12591.29,
     "overdue_invoices": 17,
     "tax_set_aside": 6965.2248,
-    "next_30_days": 15700.6615,
-    "safe_owner_pay": 3221.7537,
+    "next_30_days": 15698.4363,
+    "safe_owner_pay": 3223.9789,
     "aged": {
-      "0-30 days": 7574.49,
-      "31-60 days": 2542.98,
+      "0-30 days": 6653.73,
+      "31-60 days": 3463.74,
       "61-90 days": 1288.4,
       "90+ days": 1185.42
     },
     "forecast": [
-      27005.5408,
-      28123.4415,
-      29241.3423,
-      26245.7437,
-      27363.6444,
-      28481.5452,
-      29599.446,
-      30717.3468,
-      24870.0227,
-      25987.9235,
-      27105.8243,
-      28223.725,
-      29341.6258
+      26982.5277,
+      28077.4154,
+      29172.3031,
+      26153.6914,
+      27248.5791,
+      28343.4668,
+      29438.3544,
+      30533.2421,
+      24662.905,
+      25757.7927,
+      26852.6804,
+      27947.5681,
+      29042.4558
     ],
     "minimum_cash": 10000.0,
     "avg_monthly_sales": 19352.5875,
@@ -242,7 +242,7 @@
       "status": "Not yet",
       "fails": 2,
       "metrics": {
-        "CashBufferWeeks": 7.0664,
+        "CashBufferWeeks": 7.0674,
         "LabourPctRevenue": 0.6469,
         "TimeOnCleansMin3M": 0.7997
       }
@@ -254,7 +254,7 @@
       "metrics": {
         "PaybackMonths": 34.5455,
         "RepaymentsPctRevenue": 0.0325,
-        "CashLeftAfterDeposit": -4378.2463
+        "CashLeftAfterDeposit": -4376.0211
       }
     },
     {
@@ -264,7 +264,7 @@
       "metrics": {
         "PaybackMonths": 10.8333,
         "RepaymentsPctRevenue": 0.0123,
-        "CashLeftAfterDeposit": 1921.7537
+        "CashLeftAfterDeposit": 1923.9789
       }
     },
     {
@@ -274,7 +274,7 @@
       "metrics": {
         "PaybackMonths": 19.2308,
         "RepaymentsPctRevenue": 0.0186,
-        "CashLeftAfterDeposit": 1971.7537
+        "CashLeftAfterDeposit": 1973.9789
       }
     },
     {
